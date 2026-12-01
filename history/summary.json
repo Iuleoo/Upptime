@@ -11,9 +11,9 @@
     "uptimeMonth": "99.74%",
     "uptimeYear": "99.93%",
     "time": 131,
-    "timeDay": 97,
-    "timeWeek": 81,
-    "timeMonth": 98,
+    "timeDay": 59,
+    "timeWeek": 79,
+    "timeMonth": 91,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2025-12-12": 16,
@@ -35,10 +35,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 255,
-    "timeDay": 389,
-    "timeWeek": 198,
-    "timeMonth": 220,
-    "timeYear": 251,
+    "timeDay": 69,
+    "timeWeek": 193,
+    "timeMonth": 215,
+    "timeYear": 249,
     "dailyMinutesDown": {}
   },
   {
@@ -47,16 +47,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.yayal.cc.ico",
     "slug": "yayal",
     "status": "up",
-    "uptime": "50.56%",
+    "uptime": "50.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "54.46%",
-    "time": 680,
-    "timeDay": 695,
-    "timeWeek": 659,
-    "timeMonth": 671,
-    "timeYear": 680,
+    "uptimeYear": "54.83%",
+    "time": 681,
+    "timeDay": 775,
+    "timeWeek": 695,
+    "timeMonth": 676,
+    "timeYear": 681,
     "dailyMinutesDown": {
       "2026-05-15": 739,
       "2026-05-14": 1440,
@@ -222,8 +222,7 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2025-12-01": 1440
+      "2025-12-02": 1440
     }
   },
   {
@@ -232,18 +231,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mirrors",
     "status": "down",
-    "uptime": "17.55%",
+    "uptime": "17.51%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "0.00%",
+    "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 649,
+    "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-30": 440,
+      "2026-12-01": 915,
+      "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
@@ -606,8 +606,7 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2025-12-01": 1440
+      "2025-12-02": 1440
     }
   },
   {
@@ -625,7 +624,7 @@
     "timeDay": 3,
     "timeWeek": 6,
     "timeMonth": 5,
-    "timeYear": 7,
+    "timeYear": 6,
     "dailyMinutesDown": {}
   }
 ]

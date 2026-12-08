@@ -11,9 +11,9 @@
     "uptimeMonth": "99.74%",
     "uptimeYear": "99.93%",
     "time": 131,
-    "timeDay": 78,
-    "timeWeek": 80,
-    "timeMonth": 91,
+    "timeDay": 121,
+    "timeWeek": 85,
+    "timeMonth": 93,
     "timeYear": 118,
     "dailyMinutesDown": {
       "2025-12-12": 16,
@@ -35,9 +35,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 255,
-    "timeDay": 407,
-    "timeWeek": 224,
-    "timeMonth": 200,
+    "timeDay": 191,
+    "timeWeek": 220,
+    "timeMonth": 198,
     "timeYear": 249,
     "dailyMinutesDown": {}
   },
@@ -47,15 +47,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.yayal.cc.ico",
     "slug": "yayal",
     "status": "up",
-    "uptime": "51.11%",
+    "uptime": "51.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "56.38%",
+    "uptimeYear": "56.69%",
     "time": 681,
-    "timeDay": 742,
-    "timeWeek": 705,
-    "timeMonth": 688,
+    "timeDay": 686,
+    "timeWeek": 703,
+    "timeMonth": 684,
     "timeYear": 681,
     "dailyMinutesDown": {
       "2026-05-15": 739,
@@ -215,8 +215,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -225,7 +224,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mirrors",
     "status": "down",
-    "uptime": "17.35%",
+    "uptime": "17.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -236,7 +235,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 437,
+      "2026-12-08": 629,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -599,8 +599,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   },
   {
@@ -615,8 +614,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 6,
-    "timeDay": 2,
-    "timeWeek": 5,
+    "timeDay": 10,
+    "timeWeek": 6,
     "timeMonth": 5,
     "timeYear": 6,
     "dailyMinutesDown": {}

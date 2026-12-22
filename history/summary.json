@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 131,
-    "timeDay": 94,
-    "timeWeek": 87,
-    "timeMonth": 87,
+    "timeDay": 104,
+    "timeWeek": 90,
+    "timeMonth": 86,
     "timeYear": 115,
     "dailyMinutesDown": {
       "2025-12-28": 29,
@@ -34,7 +34,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 253,
-    "timeDay": 232,
+    "timeDay": 222,
     "timeWeek": 160,
     "timeMonth": 190,
     "timeYear": 242,
@@ -46,14 +46,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.yayal.cc.ico",
     "slug": "yayal",
     "status": "up",
-    "uptime": "52.19%",
+    "uptime": "52.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "60.19%",
+    "uptimeYear": "60.48%",
     "time": 680,
-    "timeDay": 516,
-    "timeWeek": 644,
+    "timeDay": 680,
+    "timeWeek": 647,
     "timeMonth": 677,
     "timeYear": 680,
     "dailyMinutesDown": {
@@ -200,8 +200,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {
@@ -210,7 +209,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mirrors",
     "status": "down",
-    "uptime": "16.97%",
+    "uptime": "16.94%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -221,7 +220,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 291,
+      "2026-12-22": 366,
+      "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -584,8 +584,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {

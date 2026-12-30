@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 131,
-    "timeDay": 138,
-    "timeWeek": 94,
-    "timeMonth": 90,
+    "timeDay": 61,
+    "timeWeek": 89,
+    "timeMonth": 88,
     "timeYear": 103,
     "dailyMinutesDown": {
       "2026-04-12": 188,
@@ -33,10 +33,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 252,
-    "timeDay": 280,
-    "timeWeek": 203,
-    "timeMonth": 197,
-    "timeYear": 242,
+    "timeDay": 40,
+    "timeWeek": 194,
+    "timeMonth": 185,
+    "timeYear": 241,
     "dailyMinutesDown": {}
   },
   {
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.yayal.cc.ico",
     "slug": "yayal",
     "status": "up",
-    "uptime": "52.79%",
+    "uptime": "52.86%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.40%",
-    "time": 678,
-    "timeDay": 650,
-    "timeWeek": 612,
-    "timeMonth": 666,
-    "timeYear": 678,
+    "uptimeYear": "62.66%",
+    "time": 679,
+    "timeDay": 757,
+    "timeWeek": 608,
+    "timeMonth": 668,
+    "timeYear": 679,
     "dailyMinutesDown": {
       "2026-05-15": 739,
       "2026-05-14": 1440,
@@ -191,8 +191,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -201,7 +200,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mirrors",
     "status": "down",
-    "uptime": "16.75%",
+    "uptime": "16.73%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -212,7 +211,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 395,
+      "2026-12-30": 341,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -575,8 +575,7 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
-      "2025-12-30": 1440
+      "2025-12-31": 1440
     }
   },
   {
@@ -591,7 +590,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 6,
-    "timeDay": 19,
+    "timeDay": 2,
     "timeWeek": 8,
     "timeMonth": 7,
     "timeYear": 7,
